@@ -1,0 +1,58 @@
+body{
+    background-color:orange;
+}
+
+.head{
+    color:blue;
+}
+
+.head span{
+    color:red;
+}
+
+#bglime{
+    background-color:lime;
+}
+
+ span {
+    color:black;
+    font-size: larger;
+}
+
+#para{
+    color:green;
+}
+
+p{
+    color:white;
+}
+    
+
+
+.span {
+    color: white;
+}
+
+li{
+    color: black;
+}
+
+ul span {
+    color:blue;
+    background-color: yellow;
+
+}
+
+ul li:nth-child(2) span {
+    background-color: indigo;
+}
+
+ol span {
+    color: red;
+}
+
+ol li:nth-child(2) span {
+    color:blue;
+}
+
+  
